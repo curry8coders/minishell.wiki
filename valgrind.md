@@ -8,8 +8,8 @@ minishell> cat hoge
 - リーク箇所（ソースコード行）を表示
 - リースサイズと詳細表示
 - どこでmallocしたメモリが開放されていないかを追跡
-
 ```
+
 # 例: 出力イメージ
 ==12345== 40 bytes in 1 blocks are definitely lost in loss record 1 of 1
 
